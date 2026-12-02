@@ -1,0 +1,59 @@
+{
+  "about": "Reviewed links between pieces that come from different documents, which extraction cannot propose because it reads one document at a time. scripts/add-sample-activity.ts stores each link for the English piece and, when both have one, for the Spanish variants. They show in the Knowledge Graph and on piece pages. Retrieval follows uses and explains links to add the linked piece as context for an answer, so those links stay within one knowledge base; escalates_to links are shown only.",
+  "links": [
+    {
+      "from": "u_refill-procedure_v1_1_en",
+      "to": "u_refill-procedure_v1_0_en",
+      "type": "explains",
+      "reason": "The member article explains, in plain words, the outcomes of the refill procedure: too soon to refill, prior authorization and no refills left."
+    },
+    {
+      "from": "u_refill-procedure_v1_0_en",
+      "to": "u_pharmacy-services_v1_1_en",
+      "type": "uses",
+      "reason": "When a member asks for a refill before a trip, the refill procedure relies on the travel refill rule in the trip article."
+    },
+    {
+      "from": "u_refill-procedure_v1_1_en",
+      "to": "u_handoff_appeal_en",
+      "type": "escalates_to",
+      "reason": "Asking the plan for an exception to a quantity limit is a coverage decision, which the appeal handoff script covers."
+    },
+    {
+      "from": "u_task_verify_identity_en",
+      "to": "u_script_verify_identity_en",
+      "type": "uses",
+      "reason": "The identity check task has the advocate read the identity check script before any member specific answer."
+    },
+    {
+      "from": "u_plan-letters_v1_0_en",
+      "to": "u_handoff_appeal_en",
+      "type": "escalates_to",
+      "reason": "The letters article tells a member who disagrees with a coverage decision letter that a person will help with an appeal."
+    },
+    {
+      "from": "u_plan-letters_v1_0_en",
+      "to": "u_member-services-help_v1_3_en",
+      "type": "uses",
+      "reason": "The letters article asks members to keep their letters with their plan documents, which the plan documents article describes."
+    },
+    {
+      "from": "u_member-services-help_v1_4_en",
+      "to": "u_contact_member_services_en",
+      "type": "explains",
+      "reason": "The article explains what the Member Services team helps with, the same team the contact script tells the member how to reach."
+    },
+    {
+      "from": "u_member-services-help_v1_0_en",
+      "to": "u_member-services-help_v1_2_en",
+      "type": "uses",
+      "reason": "A new ID card is mailed to the address on file, so the ID card article points to updating an address first."
+    },
+    {
+      "from": "u_member-services-help_v1_2_en",
+      "to": "u_member-services-help_v1_1_en",
+      "type": "uses",
+      "reason": "After a move, the address article points members to the pharmacy finder to find a network pharmacy near their new home."
+    }
+  ]
+}

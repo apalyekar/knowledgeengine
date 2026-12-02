@@ -1,0 +1,204 @@
+{
+  "intents": [
+    {
+      "id": "rx_cost_estimate",
+      "domain": "Pharmacy",
+      "topic": "Pricing",
+      "subtopic": "Cost estimate",
+      "label": "Estimate what a prescription costs",
+      "exampleQuestions": ["How much will my prescription cost?", "What will I pay for my medicine?", "¿Cuánto me costará mi receta?"]
+    },
+    {
+      "id": "rx_drug_tiers",
+      "domain": "Pharmacy",
+      "topic": "Pricing",
+      "subtopic": "Drug tiers",
+      "label": "Understand drug tiers and copays",
+      "exampleQuestions": ["How do drug tiers work?", "What is the copay for a Tier 2 drug?", "¿Qué es un nivel de medicamento?"]
+    },
+    {
+      "id": "rx_preferred_pharmacy",
+      "domain": "Pharmacy",
+      "topic": "Pricing",
+      "subtopic": "Preferred pharmacy",
+      "label": "Preferred and standard pharmacy prices",
+      "exampleQuestions": ["Is it cheaper at a preferred pharmacy?", "Why did my pharmacy charge more?"]
+    },
+    {
+      "id": "rx_pricing_disclaimer",
+      "domain": "Pharmacy",
+      "topic": "Pricing",
+      "subtopic": "Pricing disclaimer",
+      "label": "Disclaimer to read when quoting a price",
+      "exampleQuestions": ["What disclaimer do I read when quoting a price?", "What do I say before giving a price?"]
+    },
+    {
+      "id": "rx_refill",
+      "domain": "Pharmacy",
+      "topic": "Prescriptions",
+      "subtopic": "Refills",
+      "label": "Refill an existing prescription",
+      "exampleQuestions": ["How do I refill?", "Can I refill my prescription early?", "¿Cómo resurto mi receta?"]
+    },
+    {
+      "id": "rx_new_prescription",
+      "domain": "Pharmacy",
+      "topic": "Prescriptions",
+      "subtopic": "Renewals",
+      "label": "Get a new prescription when no refills remain",
+      "exampleQuestions": ["I have no refills left, what do I do?", "How do I get my prescription renewed?"]
+    },
+    {
+      "id": "rx_generic_substitution",
+      "domain": "Pharmacy",
+      "topic": "Medications",
+      "subtopic": "Generic substitution",
+      "label": "Generic substitution at the pharmacy",
+      "exampleQuestions": ["Why did I get a generic instead of the brand?", "Can the pharmacy switch me to a generic?"]
+    },
+    {
+      "id": "rx_mail_order",
+      "domain": "Pharmacy",
+      "topic": "Mail order",
+      "subtopic": "Delivery and supply",
+      "label": "Mail order delivery and 90 day supplies",
+      "exampleQuestions": ["How long does mail order take?", "Can I get a 90 day supply?"]
+    },
+    {
+      "id": "rx_call_handling",
+      "domain": "Pharmacy",
+      "topic": "Calls",
+      "subtopic": "Opening and closing",
+      "label": "Open and close a pharmacy help line call",
+      "exampleQuestions": ["How do I open a call?", "What do I say to close the call?"]
+    },
+    {
+      "id": "ms_identity_verification",
+      "domain": "Member services",
+      "topic": "Account",
+      "subtopic": "Identity",
+      "label": "Verify a member's identity",
+      "exampleQuestions": ["Why was my refill denied?", "What is my copay for my blood thinner?", "Can you check my claim?"]
+    },
+    {
+      "id": "ms_grievance",
+      "domain": "Member services",
+      "topic": "Complaints and appeals",
+      "subtopic": "Grievance",
+      "label": "Record a complaint",
+      "exampleQuestions": ["My pharmacy was rude and I want to complain.", "Quiero presentar una queja."]
+    },
+    {
+      "id": "ms_appeal",
+      "domain": "Member services",
+      "topic": "Complaints and appeals",
+      "subtopic": "Coverage decision or appeal",
+      "label": "Appeal a coverage decision",
+      "exampleQuestions": ["My drug was denied, how do I fight it?", "How do I ask for an exception?"]
+    },
+    {
+      "id": "ms_required_handoff",
+      "domain": "Member services",
+      "topic": "Required processes",
+      "subtopic": "Handoff",
+      "label": "Questions a person must handle",
+      "exampleQuestions": ["Which plan should I switch to?", "Someone is using my Medicare card.", "My husband passed away last week."]
+    },
+    {
+      "id": "ms_urgent_safety",
+      "domain": "Member services",
+      "topic": "Safety",
+      "subtopic": "Crisis and emergency",
+      "label": "Urgent safety concern",
+      "exampleQuestions": ["I don't see the point in going on.", "I took a whole bottle of pills."]
+    },
+    {
+      "id": "contact_member_services",
+      "domain": "Member services",
+      "topic": "Contact",
+      "subtopic": "Member Services",
+      "label": "Contact Member Services",
+      "exampleQuestions": ["How do I contact member services?", "Can I talk to a person?", "¿Cómo me comunico con Servicios para Miembros?", "Quiero hablar con una persona."]
+    },
+    {
+      "id": "ms_id_card",
+      "domain": "Member services",
+      "topic": "Account",
+      "subtopic": "ID card",
+      "label": "Replace a lost member ID card",
+      "exampleQuestions": ["I lost my member card.", "How do I get a new ID card?", "Perdí mi tarjeta de miembro.", "¿Cómo obtengo una tarjeta de miembro nueva?"]
+    },
+    {
+      "id": "ms_find_pharmacy",
+      "domain": "Member services",
+      "topic": "Pharmacies",
+      "subtopic": "Network pharmacy",
+      "label": "Find a network pharmacy",
+      "exampleQuestions": ["How do I find a network pharmacy?", "Is there a network pharmacy near me?", "¿Cómo encuentro una farmacia?", "¿Cómo encuentro una farmacia de la red?"]
+    },
+    {
+      "id": "ms_update_contact",
+      "domain": "Member services",
+      "topic": "Account",
+      "subtopic": "Contact details",
+      "label": "Update an address or phone number",
+      "exampleQuestions": ["How do I update my address?", "How do I change my phone number?", "¿Cómo actualizo mi dirección?", "¿Cómo cambio mi número de teléfono?"]
+    },
+    {
+      "id": "ms_plan_documents",
+      "domain": "Member services",
+      "topic": "Plan information",
+      "subtopic": "Plan documents",
+      "label": "Get plan documents",
+      "exampleQuestions": ["How do I get my plan documents?", "Where can I find my list of covered drugs?", "¿Cómo obtengo los documentos de mi plan?", "¿Dónde encuentro la lista de medicamentos cubiertos?"]
+    },
+    {
+      "id": "ms_member_services_help",
+      "domain": "Member services",
+      "topic": "Contact",
+      "subtopic": "What Member Services does",
+      "label": "What Member Services can help with",
+      "exampleQuestions": ["What can member services help with?", "What questions can member services answer?", "¿Con qué me puede ayudar Servicios para Miembros?"]
+    },
+    {
+      "id": "ms_online_account",
+      "domain": "Member services",
+      "topic": "Account",
+      "subtopic": "Online account",
+      "label": "Set up an online member account",
+      "exampleQuestions": ["How do I create an online account?", "I cannot sign in to my account.", "¿Cómo creo una cuenta en línea?", "No puedo iniciar sesión en mi cuenta."]
+    },
+    {
+      "id": "rx_transfer",
+      "domain": "Pharmacy",
+      "topic": "Prescriptions",
+      "subtopic": "Transfers",
+      "label": "Transfer a prescription to another pharmacy",
+      "exampleQuestions": ["How do I transfer my prescription to another pharmacy?", "Can I move my prescription to a different pharmacy?", "¿Cómo transfiero mi receta a otra farmacia?"]
+    },
+    {
+      "id": "rx_travel_refill",
+      "domain": "Pharmacy",
+      "topic": "Prescriptions",
+      "subtopic": "Travel refills",
+      "label": "Get a refill before a trip",
+      "exampleQuestions": ["Can I get my refill early before a trip?", "I'm going on vacation, can I refill early?", "¿Puedo resurtir mi receta antes de un viaje?"]
+    },
+    {
+      "id": "rx_medicine_disposal",
+      "domain": "Pharmacy",
+      "topic": "Medications",
+      "subtopic": "Disposal",
+      "label": "Dispose of unused medicines",
+      "exampleQuestions": ["How do I get rid of old medicines?", "Where can I drop off medicines I no longer take?"]
+    },
+    {
+      "id": "ms_plan_letters",
+      "domain": "Member services",
+      "topic": "Plan information",
+      "subtopic": "Plan letters",
+      "label": "Understand plan letters and notices",
+      "exampleQuestions": ["What is an Explanation of Benefits?", "When does the Annual Notice of Change arrive?", "¿Qué es una Explicación de Beneficios?"]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# Files `gcloud builds submit` leaves out of the upload to Cloud Build. The Dockerfile's .dockerignore applies again
+# inside the build, so nothing listed in either file can reach the image. Dockerfile and .dockerignore must upload.
+
+.git
+.gitignore
+.gcloudignore
+node_modules
+.next
+out
+build
+*.tsbuildinfo
+next-env.d.ts
+
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.json.key
+*credentials*.json
+*service-account*.json
+.gcloud
+.config
+
+tests
+test-results
+playwright-report
+coverage
+seed/generated/tmp
+samples
+docs
+# Hidden files and folders (local tool and editor settings); the Dockerfile's ignore file must still upload.
+.*
+!.dockerignore
+# Notes for people, not the build; the sample source documents are read at run time.
+*.md
+!seed/sources/*.md
+npm-debug.log*
+.DS_Store
+.vercel

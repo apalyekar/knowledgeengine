@@ -1,0 +1,48 @@
+# Build context for the Dockerfile. Anything listed here never reaches Cloud Build or an image layer.
+
+# Dependencies and build output are rebuilt inside the image
+node_modules
+.next
+out
+build
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets and credentials, in any form
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.json.key
+*credentials*.json
+*service-account*.json
+.gcloud
+.config
+
+# Tests, test output and scratch folders
+tests
+test-results
+playwright-report
+coverage
+seed/generated/tmp
+samples
+
+# Hidden files and folders at the root: local tool and editor settings, git metadata, env files
+.*
+
+# Test runner configs import from tests, which are left out above
+playwright.config.ts
+vitest.config.mts
+
+# Repository and tooling files the build does not need
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docs
+*.md
+!seed/sources/*.md
+npm-debug.log*
+.DS_Store
+.vercel

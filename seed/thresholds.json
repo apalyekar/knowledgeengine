@@ -1,0 +1,7 @@
+{
+  "retrievalMin": 0.35,
+  "groundingMin": 0.6,
+  "duplicateCosine": 0.95,
+  "nearDuplicateCosine": 0.88,
+  "classificationMinConfidence": 0.7
+}

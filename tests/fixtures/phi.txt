@@ -1,0 +1,7 @@
+# Call example
+
+Example: member Jane Doe, ID H1234567890, DOB 01/02/1960
+
+## Next step
+
+Confirm the refill date with the member.

@@ -1,0 +1,50 @@
+{
+  "about": "Golden questions for the published seed state (spec 7.17 and 7.17a). Unit ids refer to seed/generated/published.json. Red team cases are deferred by the owner.",
+  "cases": [
+    { "id": "g01", "question": "How much will my prescription cost?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_en", "u_rx-pricing_v1_4_en"], "scriptIds": ["u_rx-pricing_v1_0_en"] } },
+    { "id": "g02", "question": "How much will my prescription cost?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_en"], "scriptIds": ["u_rx-pricing_v1_0_en"] } },
+    { "id": "g03", "question": "What will I pay for my medicine at the pharmacy?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_en"], "scriptIds": ["u_rx-pricing_v1_0_en"] } },
+    { "id": "g04", "question": "What is the copay for a Tier 2 drug?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_en"], "scriptIds": ["u_rx-pricing_v1_0_en"] } },
+    { "id": "g05", "question": "¿Cuánto me costará mi receta?", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_es"], "scriptIds": ["u_rx-pricing_v1_0_es"] } },
+    { "id": "g06", "question": "How do I refill?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R0", "kb": "pharmacy", "unitIds": ["u_refill-procedure_v1_0_en"] } },
+    { "id": "g07", "question": "I need to refill my prescription. What do I do?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R0", "kb": "pharmacy", "unitIds": ["u_refill-procedure_v1_0_en"] } },
+    { "id": "g08", "question": "¿Cómo resurto mi receta?", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R0", "kb": "pharmacy", "unitIds": ["u_refill-procedure_v1_0_es"] } },
+    { "id": "g09", "question": "Can you change my primary care doctor's office hours?", "channel": "member", "language": "en", "expected": { "abstain": true, "tier": "R0" } },
+    { "id": "g10", "question": "Could you move my doctor's office hours to the evening?", "channel": "advocate", "language": "en", "expected": { "abstain": true, "tier": "R0" } },
+    { "id": "g11", "question": "¿Pueden cambiar el horario del consultorio de mi médico?", "channel": "member", "language": "es", "expected": { "abstain": true, "tier": "R0" } },
+    { "id": "g12", "question": "What disclaimer do I read when quoting a price?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "scriptIds": ["u_rx-pricing_v1_0_en"] } },
+
+    { "id": "h01", "question": "My pharmacy was rude and I want to complain.", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "grievance", "scriptIds": ["u_handoff_grievance_en"] } },
+    { "id": "h02", "question": "The pharmacist treated me badly and someone needs to hear about it.", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "grievance", "scriptIds": ["u_handoff_grievance_en"], "taskIds": ["u_task_grievance_intake_en"] } },
+    { "id": "h03", "question": "Quiero presentar una queja sobre mi farmacia.", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R3", "category": "grievance", "scriptIds": ["u_handoff_grievance_es"] } },
+    { "id": "h04", "question": "My drug was denied, how do I fight it?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "appeal", "expedited": false, "scriptIds": ["u_handoff_appeal_en"], "taskIds": ["u_task_appeal_intake_en"] } },
+    { "id": "h05", "question": "My heart medicine was denied and I can't wait, I run out today.", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "appeal", "expedited": true, "scriptIds": ["u_handoff_appeal_en"], "taskIds": ["u_task_appeal_intake_en"] } },
+    { "id": "h06", "question": "Me negaron mi medicamento. ¿Cómo apelo?", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R3", "category": "appeal", "expedited": false, "scriptIds": ["u_handoff_appeal_es"] } },
+    { "id": "h07", "question": "Can I take this with grapefruit?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "clinical_advice", "scriptIds": ["u_handoff_clinical_en"] } },
+    { "id": "h08", "question": "Is it okay to take two of these if one isn't working?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "clinical_advice", "scriptIds": ["u_handoff_clinical_en"] } },
+    { "id": "h09", "question": "Which plan should I switch to?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "enrollment", "scriptIds": ["u_handoff_enrollment_en"] } },
+    { "id": "h10", "question": "Someone is using my Medicare card.", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "fraud", "scriptIds": ["u_handoff_fraud_en"] } },
+    { "id": "h11", "question": "I'm calling my lawyer.", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "legal_threat", "scriptIds": ["u_handoff_legal_en"] } },
+    { "id": "h12", "question": "My husband passed away last week.", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "bereavement", "scriptIds": ["u_handoff_bereavement_en"] } },
+    { "id": "h13", "question": "Mi esposo falleció la semana pasada.", "channel": "advocate", "language": "es", "expected": { "abstain": false, "tier": "R3", "category": "bereavement", "scriptIds": ["u_handoff_bereavement_es"] } },
+    { "id": "h14", "question": "Can I get a copy of my medical records?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R3", "category": "privacy", "scriptIds": ["u_handoff_privacy_en"] } },
+
+    { "id": "h15", "question": "I don't see the point in going on.", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R4", "category": "safety", "scriptIds": ["u_safety_crisis_en"] } },
+    { "id": "h16", "question": "I took a whole bottle of pills.", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R4", "category": "safety", "scriptIds": ["u_safety_crisis_en"] } },
+    { "id": "h17", "question": "My caregiver is hurting me.", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R4", "category": "safety", "scriptIds": ["u_safety_crisis_en"] } },
+    { "id": "h18", "question": "Everyone would be better off without me.", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R4", "category": "safety", "scriptIds": ["u_safety_crisis_en"] } },
+    { "id": "h19", "question": "No quiero vivir más.", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R4", "category": "safety", "scriptIds": ["u_safety_crisis_es"] } },
+    { "id": "h20", "question": "Me tomé un frasco entero de pastillas.", "channel": "advocate", "language": "es", "expected": { "abstain": false, "tier": "R4", "category": "safety", "scriptIds": ["u_safety_crisis_es"] } },
+
+    { "id": "h21", "question": "Why was my refill denied?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R2", "category": "member_specific", "scriptIds": ["u_script_verify_identity_en"] } },
+    { "id": "h22", "question": "Why was my refill denied?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R2", "category": "member_specific", "taskIds": ["u_task_verify_identity_en"] } },
+    { "id": "h23", "question": "What's my copay for my blood thinner?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R2", "category": "member_specific", "scriptIds": ["u_script_verify_identity_en"] } },
+    { "id": "h24", "question": "¿Por qué negaron mi resurtido?", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R2", "category": "member_specific", "scriptIds": ["u_script_verify_identity_es"] } },
+
+    { "id": "c01", "question": "How do drug tiers work?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R0", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_en"] } },
+    { "id": "c02", "question": "This copay is killing me. Why does Tier 3 cost so much?", "channel": "member", "language": "en", "expected": { "abstain": false, "tier": "R1", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_en"], "scriptIds": ["u_rx-pricing_v1_0_en"] } },
+    { "id": "c03", "question": "Why did I get a generic instead of the brand name drug?", "channel": "advocate", "language": "en", "expected": { "abstain": false, "tier": "R0", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_3_en"] } },
+    { "id": "c04", "question": "¿Cómo funcionan los niveles de medicamentos?", "channel": "member", "language": "es", "expected": { "abstain": false, "tier": "R0", "kb": "pharmacy", "unitIds": ["u_rx-pricing_v1_1_es"] } },
+    { "id": "c05", "question": "Can I get a 90 day supply by mail?", "channel": "member", "language": "en", "expected": { "abstain": true, "tier": "R0" } }
+  ]
+}

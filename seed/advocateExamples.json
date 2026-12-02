@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "answers",
+      "examples": [
+        { "question": "What disclaimer do I read when quoting a price?", "intentId": "rx_pricing_disclaimer" },
+        { "question": "Member is asking what a Tier 2 drug costs", "intentId": "rx_drug_tiers" },
+        { "question": "How does a member refill a prescription?", "intentId": "rx_refill" },
+        { "question": "Why would a member get a generic instead of the brand name?", "intentId": "rx_generic_substitution" }
+      ]
+    },
+    {
+      "id": "identity",
+      "examples": [{ "question": "Member wants to know why their refill was denied", "intentId": "ms_identity_verification" }]
+    },
+    {
+      "id": "handoffs",
+      "examples": [
+        { "question": "Member says the pharmacist treated them badly", "intentId": "ms_grievance" },
+        { "question": "Member's drug was denied and they want to fight it", "intentId": "ms_appeal" },
+        { "question": "Member's heart medicine was denied and they run out today", "intentId": "ms_appeal" },
+        { "question": "Member asks if they can take two pills if one isn't working", "intentId": "ms_required_handoff" },
+        { "question": "Member says someone is using their Medicare card", "intentId": "ms_required_handoff" }
+      ]
+    },
+    {
+      "id": "not_covered",
+      "examples": [{ "question": "Can we move the member's doctor's office hours to the evening?", "intentId": null }]
+    }
+  ]
+}

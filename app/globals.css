@@ -1,0 +1,197 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+ * Knowledge Engine design tokens (spec 8.0). Light theme only.
+ * Raw values live on :root; the Tailwind theme maps utilities to them.
+ */
+:root {
+  /* Brand: a restrained green accent family */
+  --brand-50: #f3f8ec;
+  --brand-500: #78be20; /* accent only, never text on white */
+  --brand-700: #3a7313; /* primary buttons, links, focus ring */
+  --brand-800: #2c5a0e; /* primary hover, active nav text */
+
+  /* Neutrals */
+  --canvas: #f6f7f8;
+  --surface: #ffffff;
+  --line: #e2e5e9;
+  --line-strong: #c9ced4;
+  --ink: #1b2026;
+  --ink-secondary: #4d5761;
+  --ink-muted: #6b7580;
+  --hover: #f9fafb;
+
+  /* Status: text and icon in the color, on an 8 percent tint (see the tint tokens below) */
+  --status-success: #2e7d32;
+  --status-info: #1f5fad;
+  --status-warning: #9a5b00;
+  --status-danger: #b42318;
+  --status-legal: #5b3a9b;
+  --status-clinical: #0f6e78;
+  --status-stale: #b5470b;
+  --status-draft: #4d5761;
+  --status-danger-hover: #912018; /* destructive button hover, darker danger */
+
+  /*
+   * Opaque status tints. Spec 8.0 asks for a 10 percent tint; 8 percent mixed over white keeps
+   * every status color at WCAG AA (4.5:1 or better) on any surface, so the tint is fixed here.
+   */
+  --status-success-tint: color-mix(in srgb, var(--status-success) 8%, #ffffff);
+  --status-info-tint: color-mix(in srgb, var(--status-info) 8%, #ffffff);
+  --status-warning-tint: color-mix(in srgb, var(--status-warning) 8%, #ffffff);
+  --status-danger-tint: color-mix(in srgb, var(--status-danger) 8%, #ffffff);
+  --status-legal-tint: color-mix(in srgb, var(--status-legal) 8%, #ffffff);
+  --status-clinical-tint: color-mix(in srgb, var(--status-clinical) 8%, #ffffff);
+  --status-stale-tint: color-mix(in srgb, var(--status-stale) 8%, #ffffff);
+
+  /* shadcn/ui semantic tokens, mapped onto the palette above */
+  --background: var(--canvas);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --popover: var(--surface);
+  --popover-foreground: var(--ink);
+  --primary: var(--brand-700);
+  --primary-foreground: #ffffff;
+  --secondary: var(--surface);
+  --secondary-foreground: var(--ink);
+  --muted: var(--canvas);
+  --muted-foreground: var(--ink-muted);
+  --accent: var(--canvas);
+  --accent-foreground: var(--ink);
+  --destructive: var(--status-danger);
+  --border: var(--line);
+  --input: var(--line-strong);
+  --ring: var(--brand-700);
+  --chart-1: var(--brand-500);
+  --chart-2: var(--status-info);
+  --chart-3: var(--status-clinical);
+  --chart-4: var(--status-legal);
+  --chart-5: var(--ink-muted);
+  --radius: 8px;
+
+  /* Layout */
+  --header-height: 56px;
+  --footer-height: 40px;
+  --nav-width: 248px;
+  --nav-width-collapsed: 64px;
+}
+
+@theme inline {
+  --font-sans: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-source-code), ui-monospace, monospace;
+  --font-heading: var(--font-source-sans), ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-50: var(--brand-50);
+  --color-brand-500: var(--brand-500);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-hover: var(--hover);
+
+  --color-success: var(--status-success);
+  --color-info: var(--status-info);
+  --color-warning: var(--status-warning);
+  --color-danger: var(--status-danger);
+  --color-danger-hover: var(--status-danger-hover);
+  --color-legal: var(--status-legal);
+  --color-clinical: var(--status-clinical);
+  --color-stale: var(--status-stale);
+  --color-draft: var(--status-draft);
+  --color-success-tint: var(--status-success-tint);
+  --color-info-tint: var(--status-info-tint);
+  --color-warning-tint: var(--status-warning-tint);
+  --color-danger-tint: var(--status-danger-tint);
+  --color-legal-tint: var(--status-legal-tint);
+  --color-clinical-tint: var(--status-clinical-tint);
+  --color-stale-tint: var(--status-stale-tint);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  /* Type scale (px / line height) */
+  --text-overline: 11px;
+  --text-overline--line-height: 16px;
+  --text-overline--letter-spacing: 0.06em;
+  --text-caption: 12px;
+  --text-caption--line-height: 16px;
+  --text-dense: 13px;
+  --text-dense--line-height: 18px;
+  --text-body: 14px;
+  --text-body--line-height: 20px;
+  --text-lead: 16px;
+  --text-lead--line-height: 24px;
+  --text-section: 20px;
+  --text-section--line-height: 28px;
+  --text-page: 24px;
+  --text-page--line-height: 32px;
+  --text-display: 30px;
+  --text-display--line-height: 38px;
+
+  /* Radius: 6 px controls, 8 px cards and panels */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 8px;
+  --radius-2xl: 8px;
+  --radius-3xl: 8px;
+  --radius-4xl: 8px;
+
+  /* Floating layers only: menus, dialogs, toasts */
+  --shadow-float: 0 4px 16px rgb(27 32 38 / 0.08), 0 1px 3px rgb(27 32 38 / 0.06);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply font-sans;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas text-body text-ink;
+  }
+  :focus-visible {
+    outline: 2px solid var(--brand-700);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--brand-50);
+    color: var(--ink);
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}

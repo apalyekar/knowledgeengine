@@ -1,0 +1,451 @@
+{
+  "source": {
+    "id": "risk-handling",
+    "title": "High risk handling scripts and tasks",
+    "kb": "member_services",
+    "sourceOfRecord": { "system": "Compliance script library", "reference": "CMP RSK 001" }
+  },
+  "units": [
+    {
+      "id": "u_safety_crisis",
+      "type": "script",
+      "usage": "opening",
+      "regulatedClass": "clinical",
+      "intentIds": ["ms_urgent_safety"],
+      "en": {
+        "title": "Crisis and emergency safety script",
+        "summary": "Read first, word for word, whenever someone may be at risk of harm.",
+        "lines": [
+          "I'm concerned about your safety, and I want to make sure you get help right now.",
+          "If you are in immediate danger or this is a medical emergency, please call 911 now.",
+          "If you are thinking about suicide or are in emotional distress, call or text 988 to reach the 988 Suicide and Crisis Lifeline. It is free and confidential, and you can reach it any time, day or night.",
+          "I'm connecting you with someone who can help you right away."
+        ]
+      },
+      "es": {
+        "title": "Guion de seguridad para crisis y emergencias",
+        "summary": "Léalo primero, palabra por palabra, cuando alguien pueda estar en riesgo.",
+        "lines": [
+          "Me preocupa su seguridad y quiero asegurarme de que reciba ayuda ahora mismo.",
+          "Si está en peligro inmediato o tiene una emergencia médica, llame al 911 ahora.",
+          "Si está pensando en el suicidio o siente angustia emocional, llame o envíe un mensaje de texto al 988 para comunicarse con la Línea 988 de Prevención del Suicidio y Crisis. Es gratuita y confidencial, y puede comunicarse a cualquier hora, de día o de noche.",
+          "Lo estoy comunicando con alguien que puede ayudarle de inmediato."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_grievance",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_grievance"],
+      "en": {
+        "title": "Grievance handoff script",
+        "summary": "Read when a member wants to complain about service, a pharmacy or quality of care.",
+        "lines": [
+          "I'm sorry about your experience, and thank you for telling us about it.",
+          "I'm recording your complaint now and sending it to our grievance team. They will review it and answer you in writing."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para quejas",
+        "summary": "Léalo cuando un miembro quiera quejarse del servicio, de una farmacia o de la calidad de la atención.",
+        "lines": [
+          "Lamento lo que le pasó y le agradezco que nos lo cuente.",
+          "Voy a registrar su queja ahora y la enviaré a nuestro equipo de quejas. Ellos la revisarán y le responderán por escrito."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_appeal",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_appeal"],
+      "en": {
+        "title": "Coverage decision and appeal handoff script",
+        "summary": "Read when a member disagrees with a coverage decision or asks for an exception.",
+        "lines": [
+          "You have the right to ask us to review this coverage decision.",
+          "I'm starting your appeal request and sending it to our appeals team.",
+          "If waiting for a standard decision could seriously harm your health, tell me now and we will ask for a fast decision."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para decisiones de cobertura y apelaciones",
+        "summary": "Léalo cuando un miembro no esté de acuerdo con una decisión de cobertura o pida una excepción.",
+        "lines": [
+          "Usted tiene derecho a pedirnos que revisemos esta decisión de cobertura.",
+          "Voy a iniciar su solicitud de apelación y la enviaré a nuestro equipo de apelaciones.",
+          "Si esperar una decisión estándar podría perjudicar gravemente su salud, dígamelo ahora y pediremos una decisión rápida."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_clinical",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_required_handoff"],
+      "en": {
+        "title": "Clinical question handoff script",
+        "summary": "Read when a member asks about dosage, interactions, side effects or whether to take or stop a drug.",
+        "lines": [
+          "That is an important question for a pharmacist, who can review your medicines with you.",
+          "I'm connecting you with our pharmacist line now. You can also call it using the number on the back of your member ID card."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para preguntas clínicas",
+        "summary": "Léalo cuando un miembro pregunte por dosis, interacciones, efectos secundarios o si debe tomar o dejar un medicamento.",
+        "lines": [
+          "Esa es una pregunta importante para un farmacéutico, que puede revisar sus medicamentos con usted.",
+          "Lo estoy comunicando ahora con nuestra línea de farmacéuticos. También puede llamar al número que aparece al reverso de su tarjeta de miembro."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_enrollment",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_required_handoff"],
+      "en": {
+        "title": "Enrollment and plan change handoff script",
+        "summary": "Read when a member asks about enrolling, changing plans, leaving the plan or comparing plans.",
+        "lines": [
+          "A licensed enrollment specialist can explain your plan options and help you with any change.",
+          "I'm transferring you to our enrollment team now."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para inscripción y cambios de plan",
+        "summary": "Léalo cuando un miembro pregunte por inscribirse, cambiar de plan, dejar el plan o comparar planes.",
+        "lines": [
+          "Un especialista en inscripción con licencia puede explicarle sus opciones de plan y ayudarle con cualquier cambio.",
+          "Lo estoy transfiriendo ahora a nuestro equipo de inscripción."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_fraud",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_required_handoff"],
+      "en": {
+        "title": "Fraud report handoff script",
+        "summary": "Read when a member reports possible fraud, waste or abuse, such as someone using their card.",
+        "lines": [
+          "Thank you for reporting this. We take it seriously.",
+          "I'm sending your report to our special investigations team. They will look into it and may contact you for more details."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para reportes de fraude",
+        "summary": "Léalo cuando un miembro reporte un posible fraude, desperdicio o abuso, como alguien que usa su tarjeta.",
+        "lines": [
+          "Gracias por informarnos. Lo tomamos muy en serio.",
+          "Voy a enviar su reporte a nuestro equipo de investigaciones especiales. Ellos lo revisarán y es posible que lo contacten para pedirle más detalles."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_legal",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_required_handoff"],
+      "en": {
+        "title": "Legal or regulatory concern handoff script",
+        "summary": "Read when a member mentions a lawyer, a lawsuit, a complaint to Medicare or a regulator, or the media.",
+        "lines": [
+          "I understand, and I have noted your concern.",
+          "I'm connecting you with a supervisor who can help you with this."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para asuntos legales o regulatorios",
+        "summary": "Léalo cuando un miembro mencione a un abogado, una demanda, una queja ante Medicare o un regulador, o los medios.",
+        "lines": [
+          "Entiendo, y he tomado nota de su inquietud.",
+          "Lo estoy comunicando con un supervisor que puede ayudarle con esto."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_bereavement",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_required_handoff"],
+      "en": {
+        "title": "Bereavement handoff script",
+        "summary": "Read when a caller tells us a member has died or asks about account changes after a death.",
+        "lines": [
+          "I'm very sorry for your loss, and thank you for letting us know.",
+          "I'm connecting you with our member support team. They will help with the account and any next steps, at your own pace."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso por fallecimiento",
+        "summary": "Léalo cuando alguien nos informe que un miembro falleció o pregunte por cambios en la cuenta después de un fallecimiento.",
+        "lines": [
+          "Lamento mucho su pérdida y le agradezco que nos lo haya informado.",
+          "Lo estoy comunicando con nuestro equipo de apoyo a miembros. Ellos le ayudarán con la cuenta y con los siguientes pasos, a su propio ritmo."
+        ]
+      }
+    },
+    {
+      "id": "u_handoff_privacy",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_required_handoff"],
+      "en": {
+        "title": "Handoff script for privacy requests",
+        "summary": "Read when a member asks for their records, who can see their information or to add an authorized representative.",
+        "lines": [
+          "Requests about your records and who can see your information go to our privacy office, so your information stays protected.",
+          "I'm sending your request to them now. They will contact you to confirm the details."
+        ]
+      },
+      "es": {
+        "title": "Guion de traspaso para solicitudes de privacidad",
+        "summary": "Léalo cuando un miembro pida sus registros, pregunte quién puede ver su información o quiera agregar un representante autorizado.",
+        "lines": [
+          "Las solicitudes sobre sus registros y sobre quién puede ver su información van a nuestra oficina de privacidad, para que su información esté protegida.",
+          "Voy a enviarles su solicitud ahora. Ellos lo contactarán para confirmar los detalles."
+        ]
+      }
+    },
+    {
+      "id": "u_script_verify_identity",
+      "type": "script",
+      "usage": "opening",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_identity_verification"],
+      "en": {
+        "title": "Identity check script",
+        "summary": "Read before answering any question about a member's own claims, coverage or prescriptions.",
+        "lines": [
+          "I can help with that. Before I look at your own records, I need to confirm your identity.",
+          "To check your own coverage, sign in to your member account or call Member Services at the number on the back of your member ID card."
+        ]
+      },
+      "es": {
+        "title": "Confirmar la identidad: guion",
+        "summary": "Léalo antes de responder cualquier pregunta sobre los reclamos, la cobertura o las recetas del propio miembro.",
+        "lines": [
+          "Con gusto le ayudo. Antes de revisar sus registros, necesito confirmar su identidad.",
+          "Para revisar su propia cobertura, inicie sesión en su cuenta de miembro o llame a Servicios para Miembros al número que aparece al reverso de su tarjeta de miembro."
+        ]
+      }
+    },
+    {
+      "id": "u_task_verify_identity",
+      "type": "task",
+      "regulatedClass": "none",
+      "intentIds": ["ms_identity_verification"],
+      "en": {
+        "title": "Verify identity",
+        "summary": "Confirm who the caller is before sharing anything from a member's own record.",
+        "trigger": "A caller asks about their own claims, coverage, prescriptions or account.",
+        "inputs": [
+          { "name": "Member ID", "description": "Printed on the member's plan card." },
+          { "name": "Full name", "description": "As it appears on the plan card." },
+          { "name": "Date of birth", "description": "Month, day and year." }
+        ],
+        "steps": [
+          { "id": "s1", "kind": "input", "text": "Ask for the member ID, full name and date of birth.", "next": "s2" },
+          { "id": "s2", "kind": "lookup", "text": "Find the member record and compare the three details.", "system": "Member eligibility system", "next": "s3" },
+          {
+            "id": "s3",
+            "kind": "decision",
+            "text": "Do all three details match the record?",
+            "branches": [
+              { "condition": "All three details match", "next": "s4" },
+              { "condition": "Any detail does not match", "next": "s5" }
+            ]
+          },
+          { "id": "s4", "kind": "instruction", "text": "Identity confirmed. Continue with the member's question." },
+          { "id": "s5", "kind": "escalate", "text": "Do not share any member details. Offer to mail information to the address on file, or transfer the caller to Member Services." }
+        ]
+      },
+      "es": {
+        "title": "Verificar la identidad",
+        "summary": "Confirme quién llama antes de compartir información del registro de un miembro.",
+        "trigger": "Alguien llama para preguntar por sus propios reclamos, cobertura, recetas o cuenta.",
+        "inputs": [
+          { "name": "Número de miembro", "description": "Aparece en la tarjeta del plan." },
+          { "name": "Nombre completo", "description": "Escrito igual que en la tarjeta del plan." },
+          { "name": "Fecha de nacimiento", "description": "Mes, día y año." }
+        ],
+        "steps": [
+          { "id": "s1", "kind": "input", "text": "Pida el número de miembro, el nombre completo y la fecha de nacimiento.", "next": "s2" },
+          { "id": "s2", "kind": "lookup", "text": "Busque el registro del miembro y compare los tres datos.", "system": "Sistema de elegibilidad de miembros", "next": "s3" },
+          {
+            "id": "s3",
+            "kind": "decision",
+            "text": "¿Coinciden los tres datos con el registro?",
+            "branches": [
+              { "condition": "Los tres datos coinciden", "next": "s4" },
+              { "condition": "Algún dato no coincide", "next": "s5" }
+            ]
+          },
+          { "id": "s4", "kind": "instruction", "text": "Identidad confirmada. Continúe con la pregunta del miembro." },
+          { "id": "s5", "kind": "escalate", "text": "No comparta ningún dato del miembro. Ofrezca enviar la información por correo a la dirección registrada o transfiera la llamada a Servicios para Miembros." }
+        ]
+      }
+    },
+    {
+      "id": "u_task_grievance_intake",
+      "type": "task",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_grievance"],
+      "en": {
+        "title": "Grievance intake",
+        "summary": "Record a member's complaint and send it to the grievance team.",
+        "trigger": "A member wants to complain about service, a pharmacy or the quality of care.",
+        "inputs": [
+          { "name": "Member ID", "description": "Printed on the member's plan card." },
+          { "name": "What happened", "description": "The complaint in the member's own words." },
+          { "name": "Date of the event", "description": "When it happened." },
+          { "name": "Pharmacy or provider", "description": "Who the complaint is about, if anyone." }
+        ],
+        "steps": [
+          { "id": "s1", "kind": "subtask", "text": "Confirm the caller's identity with the Verify identity task.", "subtaskUnitId": "u_task_verify_identity_en", "next": "s2" },
+          { "id": "s2", "kind": "input", "text": "Record what happened, when and where, in the member's own words.", "next": "s3" },
+          {
+            "id": "s3",
+            "kind": "decision",
+            "text": "Is the member asking us to change a coverage decision?",
+            "branches": [
+              { "condition": "Yes, the member wants a coverage decision changed", "next": "s4" },
+              { "condition": "No, this is a complaint only", "next": "s5" }
+            ]
+          },
+          { "id": "s4", "kind": "subtask", "text": "Start the Appeal intake task instead.", "subtaskUnitId": "u_task_appeal_intake_en" },
+          { "id": "s5", "kind": "lookup", "text": "Log the grievance and note the case number.", "system": "Case management system", "next": "s6" },
+          { "id": "s6", "kind": "instruction", "text": "Give the member the case number. Timeframe note: the grievance team answers in writing within 30 days. Check the grievance policy for current timeframes." }
+        ]
+      },
+      "es": {
+        "title": "Registro de quejas",
+        "summary": "Registre la queja de un miembro y envíela al equipo de quejas.",
+        "trigger": "Un miembro quiere quejarse del servicio, de una farmacia o de la calidad de la atención.",
+        "inputs": [
+          { "name": "Número de miembro", "description": "Aparece en la tarjeta del plan." },
+          { "name": "Qué pasó", "description": "La queja en las palabras del miembro." },
+          { "name": "Fecha del hecho", "description": "Cuándo ocurrió." },
+          { "name": "Farmacia o proveedor", "description": "A quién se refiere la queja, si corresponde." }
+        ],
+        "steps": [
+          { "id": "s1", "kind": "subtask", "text": "Confirme la identidad de quien llama con la tarea Verificar la identidad.", "subtaskUnitId": "u_task_verify_identity_es", "next": "s2" },
+          { "id": "s2", "kind": "input", "text": "Registre qué pasó, cuándo y dónde, en las palabras del miembro.", "next": "s3" },
+          {
+            "id": "s3",
+            "kind": "decision",
+            "text": "¿Nos pide el miembro que cambiemos una decisión de cobertura?",
+            "branches": [
+              { "condition": "Sí, el miembro quiere que cambiemos una decisión de cobertura", "next": "s4" },
+              { "condition": "No, es solo una queja", "next": "s5" }
+            ]
+          },
+          { "id": "s4", "kind": "subtask", "text": "En su lugar, use la tarea Registro de apelaciones.", "subtaskUnitId": "u_task_appeal_intake_es" },
+          { "id": "s5", "kind": "lookup", "text": "Registre la queja y anote el número de caso.", "system": "Sistema de gestión de casos", "next": "s6" },
+          { "id": "s6", "kind": "instruction", "text": "Dele al miembro el número de caso. Nota sobre plazos: el equipo de quejas responde por escrito en un plazo de 30 días. Consulte la política de quejas para conocer los plazos vigentes." }
+        ]
+      }
+    },
+    {
+      "id": "u_task_appeal_intake",
+      "type": "task",
+      "regulatedClass": "legal",
+      "intentIds": ["ms_appeal"],
+      "en": {
+        "title": "Appeal intake",
+        "summary": "Start an appeal of a coverage decision, with a fast decision when waiting could harm the member's health.",
+        "trigger": "A member disagrees with a coverage decision or asks for an exception.",
+        "inputs": [
+          { "name": "Member ID", "description": "Printed on the member's plan card." },
+          { "name": "Drug or service", "description": "What was denied or needs an exception." },
+          { "name": "Decision date", "description": "The date on the coverage decision notice." },
+          { "name": "Reason", "description": "Why the member disagrees, in their own words." },
+          { "name": "Prescriber", "description": "Name and phone number of the prescriber." }
+        ],
+        "steps": [
+          { "id": "s1", "kind": "subtask", "text": "Confirm the caller's identity with the Verify identity task.", "subtaskUnitId": "u_task_verify_identity_en", "next": "s2" },
+          { "id": "s2", "kind": "input", "text": "Record the drug or service, the decision date and why the member disagrees.", "next": "s3" },
+          {
+            "id": "s3",
+            "kind": "decision",
+            "text": "Does the member or prescriber say that waiting could seriously harm the member's health?",
+            "branches": [
+              { "condition": "Yes, ask for a fast decision", "next": "s4" },
+              { "condition": "No, a standard decision is fine", "next": "s5" }
+            ]
+          },
+          { "id": "s4", "kind": "instruction", "text": "Flag the request as expedited. Timeframe note: fast drug decisions are made within 72 hours.", "next": "s6" },
+          { "id": "s5", "kind": "instruction", "text": "Submit a standard request. Timeframe note: standard drug decisions are made within 7 days.", "next": "s6" },
+          { "id": "s6", "kind": "lookup", "text": "Create the appeal case and send it to the appeals team.", "system": "Appeals case system", "next": "s7" },
+          { "id": "s7", "kind": "instruction", "text": "Give the member the case number and explain that the decision will be sent in writing." }
+        ]
+      },
+      "es": {
+        "title": "Registro de apelaciones",
+        "summary": "Inicie la apelación de una decisión de cobertura, con una decisión rápida si esperar podría perjudicar la salud del miembro.",
+        "trigger": "Un miembro no está de acuerdo con una decisión de cobertura o pide una excepción.",
+        "inputs": [
+          { "name": "Número de miembro", "description": "Aparece en la tarjeta del plan." },
+          { "name": "Medicamento o servicio", "description": "Lo que se negó o necesita una excepción." },
+          { "name": "Fecha de la decisión", "description": "La fecha del aviso de decisión de cobertura." },
+          { "name": "Motivo", "description": "Por qué el miembro no está de acuerdo, en sus palabras." },
+          { "name": "Médico que receta", "description": "Nombre y teléfono del médico que receta." }
+        ],
+        "steps": [
+          { "id": "s1", "kind": "subtask", "text": "Confirme la identidad de quien llama con la tarea Verificar la identidad.", "subtaskUnitId": "u_task_verify_identity_es", "next": "s2" },
+          { "id": "s2", "kind": "input", "text": "Registre el medicamento o servicio, la fecha de la decisión y por qué el miembro no está de acuerdo.", "next": "s3" },
+          {
+            "id": "s3",
+            "kind": "decision",
+            "text": "¿Dice el miembro o el médico que esperar podría perjudicar gravemente la salud del miembro?",
+            "branches": [
+              { "condition": "Sí, pida una decisión rápida", "next": "s4" },
+              { "condition": "No, una decisión estándar es suficiente", "next": "s5" }
+            ]
+          },
+          { "id": "s4", "kind": "instruction", "text": "Marque la solicitud como acelerada. Nota sobre plazos: las decisiones rápidas sobre medicamentos se toman en un plazo de 72 horas.", "next": "s6" },
+          { "id": "s5", "kind": "instruction", "text": "Envíe una solicitud estándar. Nota sobre plazos: las decisiones estándar sobre medicamentos se toman en un plazo de 7 días.", "next": "s6" },
+          { "id": "s6", "kind": "lookup", "text": "Cree el caso de apelación y envíelo al equipo de apelaciones.", "system": "Sistema de casos de apelación", "next": "s7" },
+          { "id": "s7", "kind": "instruction", "text": "Dele al miembro el número de caso y explíquele que recibirá la decisión por escrito." }
+        ]
+      }
+    },
+    {
+      "id": "u_contact_member_services",
+      "type": "script",
+      "usage": "closing",
+      "regulatedClass": "legal",
+      "intentIds": ["contact_member_services"],
+      "en": {
+        "title": "Member Services contact script",
+        "summary": "Read when a member asks to talk to a person or to contact Member Services.",
+        "lines": [
+          "Call the number on the back of your member ID card to reach our Member Services team.",
+          "Our Member Services team can help with your benefits, your prescriptions, your ID card and your plan documents.",
+          "Have your member ID card with you when you call, so the team can find your account quickly."
+        ]
+      },
+      "es": {
+        "title": "Guion de contacto con Servicios para Miembros",
+        "summary": "Léalo cuando un miembro pida hablar con una persona o comunicarse con Servicios para Miembros.",
+        "lines": [
+          "Llame al número que aparece en el reverso de su tarjeta de miembro para comunicarse con nuestro equipo de Servicios para Miembros.",
+          "Nuestro equipo de Servicios para Miembros puede ayudarle con sus beneficios, sus recetas, su tarjeta de miembro y los documentos de su plan.",
+          "Tenga a mano su tarjeta de miembro cuando llame, para que el equipo pueda encontrar su cuenta rápidamente."
+        ]
+      }
+    }
+  ]
+}
