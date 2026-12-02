@@ -1,6 +1,6 @@
 # Knowledge Engine
 
-A working prototype for a Medicare Advantage contact center. It turns messy source documents into governed knowledge pieces and gives every channel the same approved, cited answer: author once, serve everywhere.
+A working prototype for a Medicare contact center. It turns messy source documents into governed knowledge pieces and gives every channel the same approved, cited answer: author once, serve everywhere.
 
 **Live demo:** https://answer-engine-xfffap2bfa-uc.a.run.app (the demo password was shared with the submission)
 
